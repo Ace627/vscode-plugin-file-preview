@@ -1,0 +1,5 @@
+allowBuilds:
+  esbuild: true
+  '@vscode/vsce-sign': true
+  keytar: false
+  canvas: false
