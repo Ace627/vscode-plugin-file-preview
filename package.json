@@ -5,6 +5,7 @@
   "version": "0.0.1",
   "publisher": "local",
   "author": "当时只道是寻常",
+  "icon": "images/icon.png",
   "license": "MIT",
   "engines": {
     "vscode": "^1.74.0"
